@@ -1,0 +1,11 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"addin",
+	"id":	"e6b27d49-3a81-4f91-8840-7e1124d9c71a",
+	"author":	"Leonardo Gulli with Antigravity",
+	"description":	"SleekUnfold 1.2 - Unwraps developable and non-developable 3D surface faces into 2D sketch profiles on the XY plane with live viewport preview.",
+	"version":	"1.2.0",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

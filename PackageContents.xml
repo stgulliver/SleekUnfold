@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage 
+    SchemaVersion="1.0" 
+    AutodeskProduct="Fusion360" 
+    ProductType="Application" 
+    Name="SleekUnfold" 
+    AppVersion="1.2.0" 
+    Description="SleekUnfold 1.2 - Unwraps 3D surface faces into 2D profile sketches with real-time live preview." 
+    Author="Leonardo Gulli with Antigravity" 
+    ProductCode="{E6B27D49-3A81-4F91-8840-7E1124D9C71A}" 
+    UpgradeCode="{A1F2C3D4-E5F6-7890-ABCD-1234567890EF}" 
+    Icon="./SleekUnfold.png"
+    OnlineDocumentation="./Contents/docs/QuickStart.html">
+    
+    <CompanyDetails Name="Leonardo Gulli" Email="leo.marc.gulli@gmail.com" Url="etsy.com/shop/loriancapo" />
+    
+    <Components Description="SleekUnfold Fusion 360 Add-In">
+        <RuntimeRequirements OS="Win64|MacOS" Platform="Fusion360" SeriesMin="2.0" SeriesMax="2.99" />
+        <ComponentEntry 
+            AppName="SleekUnfold" 
+            ModuleName="./Contents/SleekUnfold.py" 
+            AppDescription="Surface Unwrapper for Autodesk Fusion 360" />
+    </Components>
+</ApplicationPackage>

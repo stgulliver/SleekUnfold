@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SleekUnfold 1.2 - Quick Start Guide</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
+        header { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white; padding: 30px; border-radius: 8px; text-align: center; }
+        h1 { margin: 0; font-size: 2.2em; }
+        p.subtitle { margin: 5px 0 0 0; color: #00d2ff; font-weight: 500; }
+        .card { background: white; padding: 25px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        h2 { color: #203a43; border-bottom: 2px solid #00d2ff; padding-bottom: 5px; }
+        ol, ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        .badge { background: #00d2ff; color: #0f2027; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 0.85em; }
+        footer { text-align: center; padding: 20px; color: #777; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SleekUnfold 1.2</h1>
+    <p.subtitle>Autodesk Fusion 360 Surface Unwrapping Add-In</p.subtitle>
+</header>
+
+<div class="card">
+    <h2>Overview</h2>
+    <p><strong>SleekUnfold 1.2</strong> unwraps 3D surface faces—including flat planar faces, cylindrical/extruded bends, developable sheet metal profiles (such as guitar sides), and non-developable double-curved surfaces—into flattened, exact 2D profile sketches directly in your Autodesk Fusion 360 design tree.</p>
+</div>
+
+<div class="card">
+    <h2>Features </h2>
+    <ul>
+        <li><strong>Real-Time Live Viewport Preview:</strong> Bright electric cyan line graphics preview appears live in the viewport as soon as a face is selected or the Distortion Balance slider is moved.</li>
+        <li><strong>Smart Linearity RDP Point Reduction:</strong> Straight edges are automatically simplified to <em>EXACTLY 2 CONTROL POINTS</em>, eliminating sketch point clutter and making sketch editing blazingly fast.</li>
+        <li><strong>Exact 1:1 CAD Arc-Length Preservation:</strong> Uses Fusion 360's exact 3D CAD kernel evaluator to enforce 100% 1:1 length and width accuracy across all edges.</li>
+        <li><strong>1:1 Affine Inner Feature Anchoring:</strong> Inner loops (holes, slots, cutouts) are projected in the exact local coordinate frame of the outer boundary, preserving relative positioning.</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Quick Start Guide</h2>
+    <ol>
+        <li>Open your model in <strong>Autodesk Fusion 360</strong>.</li>
+        <li>Navigate to <strong>SOLID &gt; Create &gt; SleekUnfold</strong> or <strong>SURFACE &gt; Create &gt; SleekUnfold 1.2</strong>.</li>
+        <li>Click <strong>Select Face</strong> and select any 3D surface face on your body.</li>
+        <li>Observe the electric cyan live 2D preview in the viewport.</li>
+        <li>Adjust the <strong>Distortion Balance</strong> slider (0% Area-Preserving to 100% Angle-Preserving) if unrolling double-curved non-developable surfaces.</li>
+        <li>Click <strong>OK</strong>. SleekUnfold will instantly generate a 2D sketch named <code>unfold1</code> (or <code>unfold2</code>, <code>unfold3</code>) on the XY plane.</li>
+    </ol>
+</div>
+
+<div class="card">
+    <h2>Privacy Policy</h2>
+    <p>SleekUnfold operates 100% locally on your computer. It does not collect, record, track, or transmit any personal data, CAD geometry, or user telemetry. For full details, please review our <a href="./PRIVACY.html" target="_blank">Privacy Policy</a>.</p>
+</div>
+
+<div class="card">
+    <h2>Support & Contact</h2>
+    <p>For technical support, feedback, or privacy requests, please contact:</p>
+    <ul>
+        <li><strong>Developer:</strong> Leonardo Gulli with Antigravity</li>
+        <li><strong>Support Email:</strong> <a href="mailto:leo.marc.gulli@gmail.com">leo.marc.gulli@gmail.com</a></li>
+    
+        <li><strong>Website:</strong> <a href="https://etsy.com/shop/loriancapo" target="_blank">https://etsy.com/shop/loriancapo</a></li>
+    </ul>
+</div>
+
+<footer>
+    &copy; 2026 Leonardo Gulli with Antigravity. All rights reserved. Compatible with Autodesk Fusion 360.
+</footer>
+
+</body>
+</html>
